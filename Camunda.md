@@ -12,6 +12,43 @@ Modeling tool for BPNM 2.0 and CMMN 1.1(in the current version Form) diagrams an
 
 It supports plugins [link](https://emsbach.medium.com/the-best-free-plugins-for-camundas-bpmn-2-modeler-14eee0c9fdd2) - doesn't work with the newest version. Though plugins are visible.
 
+# Create Application
+- Create simple BPMN
+- Deploy it from Modeler
+- Access it form Cockpit
+- Start the process from tasklist
+- See the running process from Cockpit
+- Complete the task from tasklist
+
+## Create simple BPMN
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/4882b14e-2ca6-4a8d-9c4e-a4d2291959d6)
+
+## Deploy it from Modeler
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/b5711656-c4dc-4aac-a6e9-74fabbc8c624)
+
+## Access it form Cockpit
+localhost:8080 by default
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/7e67e826-2166-43ca-b7f3-af1fb01d800a)
+
+## Start the process from tasklist
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/49ea617d-05e0-4518-bf00-7a2ec0cd135d)
+Start Process - top right corner
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/70f55f72-d6d4-44f2-9a86-cf1c76f7790d)
+
+## See the running process from Cockpit
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/be88f48b-f010-4d9e-b069-16935d455275)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/550cec55-afa9-4610-87e8-bfd36c3d0ac9)
+Open the process and click on the tasklist
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/138735a5-316f-460d-9541-f37f7be8af46)
+Then click claim and then complete.
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/84458312-acd9-4591-b469-730c0017be5e)
+Then we have no awaiting process
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/19115c65-bcf0-429e-a49d-98845c7ed4d8)
+
+## Complete the task from tasklist
+
+
+
 # Links
 
 * [forum](https://forum.camunda.org)
