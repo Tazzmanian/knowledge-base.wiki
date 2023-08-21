@@ -4,6 +4,14 @@
 - Install **Camunda Modeler** [link](https://camunda.com/download/modeler/)
 - Camunda server - different ways to run it [link](https://docs.camunda.org/manual/latest/installation/)
 
+# Camunda Modeler
+Modeling tool for BPNM 2.0 and CMMN 1.1(in the current version Form) diagrams and DMN 1.1 decision tables
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/cdc57b9a-b94a-4bd8-8554-3af5d12e9bbb)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/eb743733-f7e2-4f23-a58a-62a32bd2fbd8)
+
+
+It supports plugins
+
 # Links
 
 * [forum](https://forum.camunda.org)
