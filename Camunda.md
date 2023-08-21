@@ -40,13 +40,11 @@ Start Process - top right corner
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/550cec55-afa9-4610-87e8-bfd36c3d0ac9)
 Open the process and click on the tasklist
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/138735a5-316f-460d-9541-f37f7be8af46)
+## Complete the task from tasklist
 Then click claim and then complete.
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/84458312-acd9-4591-b469-730c0017be5e)
 Then we have no awaiting process
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/19115c65-bcf0-429e-a49d-98845c7ed4d8)
-
-## Complete the task from tasklist
-
 
 
 # Links
