@@ -10,7 +10,7 @@ Modeling tool for BPNM 2.0 and CMMN 1.1(in the current version Form) diagrams an
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/eb743733-f7e2-4f23-a58a-62a32bd2fbd8)
 
 
-It supports plugins [link](https://emsbach.medium.com/the-best-free-plugins-for-camundas-bpmn-2-modeler-14eee0c9fdd2)
+It supports plugins [link](https://emsbach.medium.com/the-best-free-plugins-for-camundas-bpmn-2-modeler-14eee0c9fdd2) - doesn't work with the newest version. Though plugins are visible.
 
 # Links
 
