@@ -51,18 +51,18 @@ Then we have no awaiting process
 
 # Events
 One of the most important elements in camunda.
-- Start event
-- Intermediate event
-  - boundary can be interruption and non interrupting
-  - non boundary - throw and catch
-- End event
+## Start event
+## Intermediate event
+### boundary can be interruption and non interrupting
+### non boundary - throw and catch
+## End event
 
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/fad0d5f4-498b-461d-aa3a-b412b11f02bc)
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/0a2dbe70-bd05-4e99-988d-bfab598f82b5)
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/a0edaf5c-6ba4-4768-ba7f-b922c44efebd)
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/2e6baa02-bbcb-4623-a1d1-d9006da9e90c)
 
-- link
+## link
 
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/a100ea9e-c8d9-4d9e-aa52-35fec0c2ac91)
 [Example](https://github.com/Tazzmanian/knowledge-base/blob/camunda/camunda/link_event_demo.bpmn)
@@ -80,14 +80,14 @@ And in the tasklist we will See the Receive order task.
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/0f2f5058-7015-477e-bd92-1865ba20cbea)
 After claiming and completing the next Ship the order task is added to the list
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/bd105443-0693-42c1-8443-a4f871ad5fcc)
-- message
+## message
 Message is used to start a process either by REST or the tasklist. This is done by the message name
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/3443ab4b-fa8c-4644-a13f-56876134343a)
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/a6f5dfa9-5949-43b8-b66f-93dcd06a3845)
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/3ad4c5ca-6de0-47dd-ac53-8c809f87dc87)
 
 
-- signal
+## signal
   - It is an intermediate event
   - it can be either interrupting or non interrupting
   - can be caught or thrown
@@ -102,12 +102,12 @@ Where variables are optional.
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/2e59d1ad-8813-4b9d-8bf3-ce2505ce10c2)
 
 
-- timer
+## timer
 The timer start event is 3 types: Date, Duration and Cycle.
-- error
-- conditional
-- escalation
-- compensation.
+## error
+## conditional
+## escalation
+## compensation.
 
 
 # Links
