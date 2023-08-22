@@ -49,6 +49,29 @@ Then we have no awaiting process
 # Hello World
 [baeldung example](https://www.baeldung.com/spring-boot-embedded-camunda)
 
+# Events
+One of the most important elements in camunda.
+- Start event
+- Intermediate event
+  - boundary can be interruption and non interrupting
+  - non boundary - throw and catch
+- End event
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/fad0d5f4-498b-461d-aa3a-b412b11f02bc)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/0a2dbe70-bd05-4e99-988d-bfab598f82b5)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/a0edaf5c-6ba4-4768-ba7f-b922c44efebd)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/2e6baa02-bbcb-4623-a1d1-d9006da9e90c)
+
+- link
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/a100ea9e-c8d9-4d9e-aa52-35fec0c2ac91)
+
+- message
+- signal
+- timer
+- error
+- conditional
+- escalation
+- compensation.
+
 
 # Links
 
