@@ -98,6 +98,7 @@ After starting 3 process and move them to the step with the interrupting signal
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/85c69bec-7fc7-4e39-b5b5-427b521b45d5)
 we can now send a signal using REST or programmatically. 
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/395521da-1af8-4fb3-aff0-a191dfc1dd8d)
+
 Where variables are optional.
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/2e59d1ad-8813-4b9d-8bf3-ce2505ce10c2)
 
