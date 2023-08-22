@@ -56,15 +56,37 @@ One of the most important elements in camunda.
   - boundary can be interruption and non interrupting
   - non boundary - throw and catch
 - End event
+
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/fad0d5f4-498b-461d-aa3a-b412b11f02bc)
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/0a2dbe70-bd05-4e99-988d-bfab598f82b5)
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/a0edaf5c-6ba4-4768-ba7f-b922c44efebd)
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/2e6baa02-bbcb-4623-a1d1-d9006da9e90c)
 
 - link
+
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/a100ea9e-c8d9-4d9e-aa52-35fec0c2ac91)
 [Example](https://github.com/Tazzmanian/knowledge-base/blob/camunda/camunda/link_event_demo.bpmn)
+
+After deployment when we start the process in the tasklist we will be prompted to populate the form we added
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/da065c95-a646-41a5-9fb1-ba3395d77fd8)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/7604c8e8-fcf9-452e-89f1-0aae9cc9508a)
+In the cockpit, we will see the processes
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/24ecda8d-9fdc-4548-9502-48ab12bd84e9)
+Note: I forgot the to mark the tasks as User Tasks.
+When you open the process, you will be able to see the variables.
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/4ae10cad-f977-4a2c-8570-313ee5c1aa0b)
+And in the tasklist we will See the Receive order task.
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/0f2f5058-7015-477e-bd92-1865ba20cbea)
+After claiming and completing the next Ship the order task is added to the list
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/bd105443-0693-42c1-8443-a4f871ad5fcc)
 - message
+Message is used to start a process either by REST or the tasklist. This is done by the message name
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/3443ab4b-fa8c-4644-a13f-56876134343a)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/a6f5dfa9-5949-43b8-b66f-93dcd06a3845)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/3ad4c5ca-6de0-47dd-ac53-8c809f87dc87)
+
+
 - signal
 - timer
 - error
