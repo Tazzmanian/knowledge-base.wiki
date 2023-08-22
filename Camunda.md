@@ -88,7 +88,22 @@ Message is used to start a process either by REST or the tasklist. This is done 
 
 
 - signal
+  - It is an intermediate event
+  - it can be either interrupting or non interrupting
+  - can be caught or thrown
+  - it is like broadcast
+  - all running process instance whoever has this signal, all instances will act on that signal
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/f607bf14-bc4a-499b-85f9-0f715a7f7814)
+After starting 3 process and move them to the step with the interrupting signal
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/85c69bec-7fc7-4e39-b5b5-427b521b45d5)
+we can now send a signal using REST or programmatically. 
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/395521da-1af8-4fb3-aff0-a191dfc1dd8d)
+Where variables are optional.
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/2e59d1ad-8813-4b9d-8bf3-ce2505ce10c2)
+
+
 - timer
+The timer start event is 3 types: Date, Duration and Cycle.
 - error
 - conditional
 - escalation
