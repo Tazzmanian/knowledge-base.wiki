@@ -88,6 +88,7 @@ Message is used to start a process either by REST or the tasklist. This is done 
 
 
 ## signal
+### interrupting
   - It is an intermediate event
   - it can be either interrupting or non interrupting
   - can be caught or thrown
@@ -100,7 +101,20 @@ we can now send a signal using REST or programmatically.
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/395521da-1af8-4fb3-aff0-a191dfc1dd8d)
 
 Where variables are optional.
+
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/2e59d1ad-8813-4b9d-8bf3-ce2505ce10c2)
+
+### non interrupting
+
+Similar to the interrupting but with the difference, the user has an option to choose his path.
+By picking a process instance
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/baa3769a-60ee-4f6d-b71e-67a047c4978c)
+
+we can see that there are 2 user tasks
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/b5c007c9-5440-4495-9fad-db1bd9e93976)
+
 
 
 ## timer
