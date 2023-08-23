@@ -82,6 +82,30 @@ Open a file and type `:help` or `:help <command>` for example `:help dd`
 * `u` undo
 * `ctrl+r` redo
 
+# Register types
+* Unnamed - currently shown above copy/paste - ""
+"" Holds text from d,c,s,x and operations
+* Numbered - "0 ... "9
+"0 holds last text yanked (y)
+"1 holds last text deleted (d) or changed (c)
+Numbered registers shift with each d or c.
+* Named - 26 with index from "a to "z
+
+`:reg` - we see the register of deleted and copied operations. To specify which entry to paste we use `"<numbered_index>p` or `"<numbered_index>P`
+
+`"_dd` black hole register - nothing change in the register
+
+`"ayy"` copy the current line to the "a register
+`"Ayy` append the "a register
+
+[count][register]operator or [register][count]operator
+`2"ap` or `"a2p` paste the current register 2 times
+
+
+
+
+
+
 
 
 
