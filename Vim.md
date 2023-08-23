@@ -20,26 +20,26 @@ To exit, we need to enter to press ESC to enter command line mode and then `:q!`
 To save the changes ESC to enter command line `:wq`.
 
 # Navigation in Normal mode
-* To move down a line, press "j".
-* To move up a line, press "k".
-* To move to the right, press "l".
-* To move to the left, press "h".
-* Ctrl-f is the same as the "page down" operation.
-* Ctrl-b is the same as the "page up" operation.
-* To move forward by word, use "w".
-* To move forward by end of the word, use "e".
-* To move backward by word, use "b".
-* To go to the begining of the file, type "1gg" or just "gg".
-* To move to the last line of the file, type "$G" or just "G".
-* To go to a specific line number use <LINE_NUMBER>gg or <LINE_NUMBER>G.  For example, to go to line 27, type 27gg or 27G.
-* You can even use line mode to go to a specific line.  For example, to move to line 32, you would type ":32<ENTER>".  To go to the last line, use ":$<ENTER>".
-* ^/0 move to the beginning of the line
-* $ move to the end of the line
+* To move down a line, press `j`.
+* To move up a line, press `k`.
+* To move to the right, press `l`.
+* To move to the left, press `h`.
+* `Ctrl+f` is the same as the "page down" operation.
+* `Ctrl+b` is the same as the "page up" operation.
+* To move forward by word, use `w`.
+* To move forward by end of the word, use `e`.
+* To move backward by word, use `b`.
+* To go to the beginning of the file, type `1gg` or just `gg`.
+* To move to the last line of the file, type `$G` or just `G`.
+* To go to a specific line number use `<LINE_NUMBER>gg` or `<LINE_NUMBER>G`.  For example, to go to line 27, type 27gg or 27G.
+* You can even use line mode to go to a specific line.  For example, to move to line 32, you would type `:32<ENTER>`.  To go to the last line, use `:$<ENTER>`.
+* `^/0` move to the beginning of the line
+* `$` move to the end of the line
 * `z+Enter` position text based on the caret location
-* CTRL+g shows the current position of the caret in the file
+* `CTRL+g` shows the current position of the caret in the file
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/ff8e2a79-aaa7-4c0e-8b10-74f3f05fed2c)
 
-* g+CTRL+g gives more information
+* `g+CTRL+g` gives more information
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/3842b698-03a3-4e5b-a486-5d96592721bf)
 
 * enable ruler `:set ruler` will show row,column
@@ -60,7 +60,7 @@ To save the changes ESC to enter command line `:wq`.
 * `2dd` delete 2 lines
 * `d3w` delete 3 words
 * `2d3w` delete 3 words 2 times
-* [count]operation[count]{motion}
+* `[count]operation[count]{motion}`
 * `.` repeats the last operation
 * `:w` save file
 
@@ -98,7 +98,7 @@ Numbered registers shift with each d or c.
 `"ayy"` copy the current line to the "a register
 `"Ayy` append the "a register
 
-[count][register]operator or [register][count]operator
+`[count][register]operator` or `[register][count]operator`
 `2"ap` or `"a2p` paste the current register 2 times
 
 
