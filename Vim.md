@@ -35,6 +35,7 @@ To save the changes ESC to enter command line `:wq`.
 * You can even use line mode to go to a specific line.  For example, to move to line 32, you would type ":32<ENTER>".  To go to the last line, use ":$<ENTER>".
 * ^/0 move to the beginning of the line
 * $ move to the end of the line
+* `z+Enter` position text based on the caret location
 * CTRL+g shows the current position of the caret in the file
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/ff8e2a79-aaa7-4c0e-8b10-74f3f05fed2c)
 
@@ -47,6 +48,24 @@ To save the changes ESC to enter command line `:wq`.
 * To disable it `:set noruler`
 * the ruler can be toggled with `:set ruler!`
 
+# Deleting text
+* `x`/`dl` delete the char at the caret position
+* `X`/`dh` deletes the char before the caret
+* `dw` delete word - depends on where the position is
+* `dj` delete the current line and the line below it
+* `dk` delete the current line and the line above it
+* `d0` delete everything from 0 position in the line to the caret
+* `d$`/`D` delete everything from caret position in the line to the end of the line
+* `dd` delete the current line
+* `2dd` delete 2 lines
+* `d3w` delete 3 words
+* `2d3w` delete 3 words 2 times
+* [count]operation[count]{motion}
+* `.` repeats the last operation
+* `:w` save file
+
+
+ 
 
 
 
