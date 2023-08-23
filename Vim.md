@@ -123,6 +123,21 @@ Numbered registers shift with each d or c.
 * `guw` for a word to be lowercase
 * `gU[count]U`/`gu[count]u` change the case for the whole line
 * `[count]J` combines 2 lines by adding empty space between the two
+* `f<char>` find next char in the current line
+* `F<char>` find previous char in the current line
+* `;` repeats the find command `fa`, `;` will be `fa` 
+* `,` repeats the find but in the opposite direction
+* `t<char>` find a char but position one char before
+* `T<char>` find a char but position one char after
+* `/` find next in the document, `n` for next, `N` previous
+* `?` find previous in the document, `n` for previous, `N` next
+
+Enable `is`, it is not enabled, use `set is?` to check. In response, `incsearch` should be returned. To enable it `set is`. To disable `set nois` - response `noincsearch`
+
+Highlights are removed with `:nohls` for the current search, `:set nohls` will remove the highlighting.
+* to replace words for a search use `cw` and add the new text, then move to the next, and you can use `.` to repeat the replacement.
+
+
 
 
 
