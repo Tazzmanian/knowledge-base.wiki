@@ -118,7 +118,7 @@ By picking a process instance
 
 we can see that there are 2 user tasks
 
-![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/b5c007c9-5440-4495-9fad-db1bd9e93976)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/01b2c06d-5f87-43a4-abdb-2e48a28bc2a1)
 
 
 
