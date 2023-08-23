@@ -1,6 +1,8 @@
 # What is Vim?
-Vim is an advanced text editor.
-Vim = Vi + IMproved
-Vi is short for visual
-Vi has been replaced by Vim
+* Vim is an advanced text editor.
+* Vim = Vi + IMproved
+* Vi is short for visual
+* Vi has been replaced by Vim
+
+
 
