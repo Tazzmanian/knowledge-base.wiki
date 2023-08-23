@@ -64,6 +64,20 @@ To save the changes ESC to enter command line `:wq`.
 * `.` repeats the last operation
 * `:w` save file
 
+# Help
+Open a file and type `:help` or `:help <command>` for example `:help dd`
+
+* `Ctrl+o` go to the previous section (backward)
+* `Ctrl+i` go to the next section (forward)
+* `Ctrl+]` navigate to a keyword - first position, the caret to the keyword
+* `Ctrl+d` list the commands that match the command before the caret, for example if we have `:h :q` it will bring all possible commands
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/76e0c282-c153-414f-8431-9629eb032898)
+* `Tab`/`shift+tab` will cycle through the available options for autocompletion
+
+
+
+
+
 
  
 
