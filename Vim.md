@@ -27,6 +27,7 @@ To save the changes ESC to enter command line `:wq`.
 * Ctrl-f is the same as the "page down" operation.
 * Ctrl-b is the same as the "page up" operation.
 * To move forward by word, use "w".
+* To move forward by end of the word, use "e".
 * To move backward by word, use "b".
 * To go to the begining of the file, type "1gg" or just "gg".
 * To move to the last line of the file, type "$G" or just "G".
