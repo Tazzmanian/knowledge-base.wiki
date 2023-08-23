@@ -106,7 +106,7 @@ Where variables are optional.
 
 ### non interrupting
 
-Similar to the interrupting but with the difference, the user has an option to choose his path.
+Similar to the interrupting but with the difference, we can continue with the two flows.
 By picking a process instance
 
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/baa3769a-60ee-4f6d-b71e-67a047c4978c)
