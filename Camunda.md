@@ -120,12 +120,25 @@ we can see that there are 2 user tasks
 
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/01b2c06d-5f87-43a4-abdb-2e48a28bc2a1)
 
+### as start events
+make sure to use the same start name as it is set in the end signal
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/b6a2e7bc-9004-4590-934c-b7eb124fd31b)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/eba614c6-2bf5-4703-a2f5-56640d7a02c2)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/206d0562-eaf4-4c6b-98f3-218a1c356dbd)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/819c71da-09ff-4a48-953b-42acc3b80cb4)
+
+
+
+
 
 
 ## timer
 The timer start event is 3 types: Date, Duration and Cycle.
 ## error
 ## conditional
+Condition events can be used everywhere: start event, intermediate and boundary
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/a4b2b264-7e41-4fc4-9487-b28b68613994)
+
 ## escalation
 ## compensation.
 
