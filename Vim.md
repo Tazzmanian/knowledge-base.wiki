@@ -74,6 +74,15 @@ Open a file and type `:help` or `:help <command>` for example `:help dd`
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/76e0c282-c153-414f-8431-9629eb032898)
 * `Tab`/`shift+tab` will cycle through the available options for autocompletion
 
+# Copy/Paste
+* cut with a line with `dd` then paste after the current line with `p` or above the current line with `P`
+* cut a letter with `x` the paste with `p` after the caret and `P` before the caret
+* `y` yanking(copy) `yw` copy word, `2yw` copy 2 words
+* `yy` copy line
+* `u` undo
+* `ctrl+r` redo
+
+
 
 
 
