@@ -101,6 +101,32 @@ Numbered registers shift with each d or c.
 `[count][register]operator` or `[register][count]operator`
 `2"ap` or `"a2p` paste the current register 2 times
 
+# Insert Mode
+* `i`/`insert` to edit the text.
+* `I`/`^i` to start editing at the first not blank character of the line.
+* `a` to append text after current caret position.
+* `A` to append the end of the line.
+* `o` adds a new line below
+* `O` adds a new line above
+* `<count>a` + `<text>` + `ESC` add count text/char on the same one
+* `<count>o` + `<text>` + `ESC` repeat text on multiple lines
+* `R` replace text
+* `r` replace character
+* `cw` + `new text` change word
+* `"acw` using the named register
+* `c$`/`C` change everything after the caret
+* `[lines_count]cc` replace the whole line
+* `~` toggle the letter case 
+* `g~`+`Enter`/`g~$`/g~~ toggle the case for the whole line
+* `g~[count]w` toggle the current word
+* `gUw` for a word to be upercase
+* `guw` for a word to be lowercase
+* `gU[count]U`/`gu[count]u` change the case for the whole line
+* `[count]J` combines 2 lines by adding empty space between the two
+
+
+
+
 
 
 
