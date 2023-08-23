@@ -32,8 +32,25 @@ To save the changes ESC to enter command line `:wq`.
 * To move to the last line of the file, type "$G" or just "G".
 * To go to a specific line number use <LINE_NUMBER>gg or <LINE_NUMBER>G.  For example, to go to line 27, type 27gg or 27G.
 * You can even use line mode to go to a specific line.  For example, to move to line 32, you would type ":32<ENTER>".  To go to the last line, use ":$<ENTER>".
-* ^ move to the beginning of the line
+* ^/0 move to the beginning of the line
 * $ move to the end of the line
+* CTRL+g shows the current position of the caret in the file
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/ff8e2a79-aaa7-4c0e-8b10-74f3f05fed2c)
+
+* g+CTRL+g gives more information
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/3842b698-03a3-4e5b-a486-5d96592721bf)
+
+* enable ruler `:set ruler` will show row,column
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/f98978da-1e2c-4ba9-8b26-8756d38afe5b)
+
+* To disable it `:set noruler`
+* the ruler can be toggled with `:set ruler!`
+
+
+
+
+
+
 
 
 
