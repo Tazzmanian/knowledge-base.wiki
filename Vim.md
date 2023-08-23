@@ -4,5 +4,10 @@
 * Vi is short for visual
 * Vi has been replaced by Vim
 
+# Modes
+* Insert 
+* Command/Normal
+* Line
+
 
 
