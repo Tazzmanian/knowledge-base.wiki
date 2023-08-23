@@ -106,8 +106,13 @@ Where variables are optional.
 
 ### non interrupting
 
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/08a76953-b15a-4cb7-90b9-526ffa07f2d1)
+
+
 Similar to the interrupting but with the difference, we can continue with the two flows.
 By picking a process instance
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/8508bb58-279f-4fa5-8bd5-9817ba921bb8)
 
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/baa3769a-60ee-4f6d-b71e-67a047c4978c)
 
