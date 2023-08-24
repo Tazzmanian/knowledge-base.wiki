@@ -169,7 +169,15 @@ Highlights are removed with `:nohls` for the current search, `:set nohls` will r
 Series of operations. first position the cursor
 * `qa` - to start a macro, make the changes and type `q` to save it
 * `@a` - apply macro
-![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/eb373e49-1ae9-449e-a7d1-9161eab26677)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/eb373e49-1ae9-449e-a7d1-9161eab26677) 
+
+# Visual Mode
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/de7b588a-4e58-474c-bfd1-bc9befe06ed7)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/a449555d-842b-446d-851f-453e2c20010a)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/adf2ea0f-ae8f-4cb8-b086-5c33b58d1fd1)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/2ac3a92d-d2c2-4ec1-8362-4d3113c31305)
+
+
 
 
 
