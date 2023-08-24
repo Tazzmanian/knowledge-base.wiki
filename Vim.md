@@ -177,6 +177,55 @@ Series of operations. first position the cursor
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/adf2ea0f-ae8f-4cb8-b086-5c33b58d1fd1)
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/2ac3a92d-d2c2-4ec1-8362-4d3113c31305)
 
+# Vim settings
+
+[Exercise-11-Vimrc.pdf](https://github.com/Tazzmanian/knowledge-base/files/12430015/Exercise-11-Vimrc.pdf)
+
+# Buffers and Windows
+`vim file_1 file_2 ...` - open multiple files
+
+Will open the first file. To change to the other file we can use `:e file_2` with that we can open other files as well.
+
+* `:buffers`/`:ls` to see all open files. To switch we cam use `:buffer <id>`/`:b 3`, or to next `:bn`, `:bf` to the first, `:bl` to the last.
+
+* `Ctrl+6`/`:b#` - where 6 is ^ to switch to the previously open buffer
+
+* `:bd <id>` - delete buffer
+
+* `:badd file_name` - add a buffer
+
+* `:bufdo <operation>` - do something in all buffers. `:bufdo %s/#/@/g | w` - replace and save. If we enable `hidden` we don't need to pipe the write operator but the files will be still unsaved but will be processed.
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/55592cdb-77b7-4531-95ce-efbe982c711a)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/e66e842a-b60d-426c-8a52-49f53c572e55)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/5dafa7e5-d184-4672-9d48-7bf60876de64)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/6a61f8d3-d2d6-44e3-89f9-52e82c8ba52b)
+
+* `:sp`/`:split`/`ctrl+w s` split horizontally 
+
+* `:sp file_name` to add to the windows
+
+* `:vs`/`ctrl+w v` vertical split
+
+* `:q`/`ctrl+w q` close the window
+* `:on` close all others windows
+* `ctrl+w+w` move to the next window
+* `ctrl+w h` move left
+* `ctrl+w j` move down
+* `ctrl+w k` move up
+* `ctrl+w l` move right
+* `ctrl+w r`/`ctrl+w R` rotate the windows (horizontally)
+
+* `ctrl+w H` move window left
+* `ctrl+w J` move window down
+* `ctrl+w K` move window up
+* `ctrl+w L` move window right
+
+
+
+
+
+
 
 
 
