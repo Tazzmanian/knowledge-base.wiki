@@ -153,6 +153,20 @@ Highlights are removed with `:nohls` for the current search, `:set nohls` will r
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/f4b4dd5e-869b-4f5c-bcc0-9c4ca7a98331)
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/712a122d-5503-413b-93b6-8afedc5d29b4)
 
+# Object and Macros
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/32535b2e-3a6b-481e-97c5-0da2b13d7493)
+* `daw` - delete a word
+* `diw` - delete a word without the trailing whitespace - delete inner word
+* `das` - delete a sentence
+* `dis` - delete a sentence without the whitespaces.
+* `dap`/`dip` - delete paragraph
+* `ci[`/`ci]` - change everything within the brackets
+* `cit` - change everything within a tag - caret is at the start of the tag <
+* `cat` - change everything including the tag - caret is at the start of the tag <
+* `dat` - delete everything within the tag - caret is in the tag body
+
+
+
 
 
 
