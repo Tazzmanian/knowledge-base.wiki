@@ -165,6 +165,14 @@ Highlights are removed with `:nohls` for the current search, `:set nohls` will r
 * `cat` - change everything including the tag - caret is at the start of the tag <
 * `dat` - delete everything within the tag - caret is in the tag body
 
+## Macros
+Series of operations. first position the cursor
+* `qa` - to start a macro, make the changes and type `q` to save it
+* `@a` - apply macro
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/eb373e49-1ae9-449e-a7d1-9161eab26677)
+
+
+
 
 
 
