@@ -136,6 +136,27 @@ Enable `is`, it is not enabled, use `set is?` to check. In response, `incsearch`
 
 Highlights are removed with `:nohls` for the current search, `:set nohls` will remove the highlighting.
 * to replace words for a search use `cw` and add the new text, then move to the next, and you can use `.` to repeat the replacement.
+* `*` to show the next occurrence of the word where the caret is, you can either navigate to the next with `*` or use `n/N`
+* `#` to show the previous occurrence of the word where the caret is, you can either navigate to the next with `#` or use `n/N`
+
+* `d` followed by `/<text>` will delete everything from the cursor to the text location
+
+* `:s/<old_text>/<new_text>` text replacement for the first occurrence 
+* `:s/<old_text>/<new_text>[flags]` 
+* flag `g` to replace everything on the current line
+* `:[range]s/<old_text>/<new_text>[flags]` range is the line that will be affected `3`, `1,4` or `%` all lines
+* pattern `:[/from/],[/to/]/<old_text>/<new_text>[flags]` - `:/Local/,$s/net/org/g`
+* there are different ways to escape the `/` in the search - `#` `:s#/var/pool#/usr/local#`, `\` - `:s/\/var/\/pool/\/usr/\/local#`
+
+* `:set nu` show line numbers on the left `:set nonu`, switch `:set nu!`
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/bb5cf186-a9ef-443f-a362-b703b91fc436)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/f4b4dd5e-869b-4f5c-bcc0-9c4ca7a98331)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/712a122d-5503-413b-93b6-8afedc5d29b4)
+
+
+
+
+  
 
 
 
