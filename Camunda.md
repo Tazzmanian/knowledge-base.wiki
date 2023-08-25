@@ -135,6 +135,12 @@ Condition events can be used everywhere: start event, intermediate and boundary
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/819c71da-09ff-4a48-953b-42acc3b80cb4)
 
 ## escalation
+### non interrupting
+The start event requires a variable `isFood` to be set. On the validation step a days for the shipment is required.
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/421466db-071b-4321-96b9-0e88b19dac67)
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/6dc22ae8-41b3-4cc6-ba7e-5cea0c9d8c0a)
+
 
 ## compensation.
 
