@@ -135,6 +135,7 @@ Condition events can be used everywhere: start event, intermediate and boundary
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/819c71da-09ff-4a48-953b-42acc3b80cb4)
 
 ## escalation
+
 ## compensation.
 
 
