@@ -141,6 +141,9 @@ The start event requires a variable `isFood` to be set. On the validation step a
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/421466db-071b-4321-96b9-0e88b19dac67)
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/6dc22ae8-41b3-4cc6-ba7e-5cea0c9d8c0a)
 
+Still not at the point of the gateways but I had an issue with it - not covering correct conditions.
+
+Also I had an issue with the error - the error needed the not only the `global error reference` and `name` but a `Code` as well.
 
 ## compensation.
 
