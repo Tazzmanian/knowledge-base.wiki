@@ -148,6 +148,12 @@ Also I had an issue with the error - the error needed the not only the `global e
 ### interrupting
 Similar to the non interrupting but it completes only the escalate flow.
 
+### as start event
+It can be used similar to the Link
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/70a31cc0-3005-4686-aa0a-9cbcca64e52b)
+
+
 ## compensation.
 
 
