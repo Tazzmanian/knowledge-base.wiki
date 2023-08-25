@@ -145,6 +145,9 @@ Still not at the point of the gateways but I had an issue with it - not covering
 
 Also I had an issue with the error - the error needed the not only the `global error reference` and `name` but a `Code` as well.
 
+### interrupting
+Similar to the non interrupting but it completes only the escalate flow.
+
 ## compensation.
 
 
