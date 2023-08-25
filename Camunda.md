@@ -156,8 +156,30 @@ It can be used similar to the Link
 
 ## compensation.
 
+# Task
+- task will help with modeling the actual work of a process
+- one of the most important notation while designing BPMN
+- Different type of tasks are supported by Camunda
 
-# Links
+## Types
+- service task
+- user tasks
+- script task
+- send task
+- receive task
+- business rule task
+- call task - default one
+
+### Script task
+Automated activity. When process execution arrives at the script task, the corresponding script is executed.
+
+Can inline or external.
+
+Supported script languages: groovy, javascript, jruby and jyphon.
+
+
+
+# Useful Links
 
 * [forum](https://forum.camunda.org)
 * [github](http://github.com/camunda)
