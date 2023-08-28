@@ -190,6 +190,22 @@ Just need to provide the script relative path.
 ### User Task
 Just as the examples above, it waits for user interaction before continue.
 
+### Service Task
+#### Java Class implementation
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/f7834e23-7d15-42ca-8cf7-b261c95e1d75)
+
+The class should implement `JavaDelegate`.
+
+```
+INFO: 
+
+  ... LoggerDelegate invoked by activityName='Logger', activityId=Activity_143jfn8, processDefinitionId=service_task_java_class:1:cef5d744-4597-11ee-8a7b-e00af64e1f22, processInstanceId=db4bccc5-4597-11ee-8a7b-e00af64e1f22, businessKey=123, executionId=db4bccc5-4597-11ee-8a7b-e00af64e1f22, variables={
+} 
+```
+
+
+
 # Useful Links
 
 * [forum](https://forum.camunda.org)
