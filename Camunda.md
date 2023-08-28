@@ -173,18 +173,22 @@ It can be used similar to the Link
 ### Script task
 Automated activity. When process execution arrives at the script task, the corresponding script is executed.
 
+
+Can inline or external.
+
+Supported script languages: groovy, javascript, jruby and jyphon.
+
 #### Inline
 `execution` gives as a way to store data that will be available through the rest of the execution of the process.
 
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/a69b646a-b91c-4fe2-9dfe-e01b7480499f)
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/8a467abf-ea0a-4e8d-9871-e033a19d3c25)
 
+#### External
+Just need to provide the script relative path.
 
-Can inline or external.
-
-Supported script languages: groovy, javascript, jruby and jyphon.
-
-
+### User Task
+Just as the examples above, it waits for user interaction before continue.
 
 # Useful Links
 
