@@ -208,6 +208,10 @@ INFO:
 
 We need to provide the bean name `${<bean_name>}`
 
+#### Expression
+
+Similar to script we provide the expression `${execution.setVariable(...)}`
+
 ### Business rule task
 When we have many condition and we don't want out diagram to become big we can use by creating DMN table and integrate it in our diagram.
 
