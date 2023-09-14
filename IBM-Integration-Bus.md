@@ -41,6 +41,33 @@ While dead letter queue is set on the manager level
 
 It also depends on the message header MQMD which will overwrite the existing queue setting.
 
+# MQ Output
+## Destination Mode
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/805f713d-2c2a-4ff0-952a-75c622fea737)
+
+### Queue name
+If set to `Queue name` it will write to the queue presented in
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/cdb732e8-1304-425b-aa0a-f70fccdcd991)
+
+### Reply to Queue
+It will use the queue provided in the MQMD.
+### Destination List
+Send to list of queues.
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/86db1996-4064-4379-975b-02bdb984e314)
+
+## Transaction mode
+### Automatic
+Inherits from the input. 
+### Yes/No
+
+
+
+
+
+
+
 
 
 
