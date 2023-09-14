@@ -39,7 +39,7 @@ While dead letter queue is set on the manager level
 
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/2d8d4f31-483b-472c-9035-3ad2bac871c4)
 
-It also depends on the message header.
+It also depends on the message header MQMD which will overwrite the existing queue setting.
 
 
 
