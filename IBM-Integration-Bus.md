@@ -62,6 +62,10 @@ Send to list of queues.
 Inherits from the input. 
 ### Yes/No
 
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/f200d4db-b00c-4b66-a48f-e1f81cb80e19)
+
+When we have such complex type and the Transaction mode is `YES` if the second queue fails the first one will not be sent.
+
 
 
 
