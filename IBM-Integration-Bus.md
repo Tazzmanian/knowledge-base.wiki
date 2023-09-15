@@ -66,6 +66,56 @@ Inherits from the input.
 
 When we have such complex type and the Transaction mode is `YES` if the second queue fails the first one will not be sent.
 
+# Validation
+
+First, creating a file with the following content
+```
+<root>
+	<message1>123</message1>
+	<message2>345</message2>
+</root>
+```
+Then we create a `Message set` in IIB. Message set is a container that contains the definition for our messages.
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/fd2ed38f-58a5-4034-87ca-498209df2cc0)
+
+After we create the message set we need to create the message definition file
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/8f9e9ea5-8d60-4952-aecc-e02703baf3f0)
+
+Then we update the structure we want to have for that message
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/df47254e-59bd-41c1-a444-d10ec356f30e)
+
+For us to use the message set in our app we need to provide a reference there.
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/b67dd13d-0d7a-4b96-9596-db64cf34c0a4)
+
+pick properties and select the message set
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/96ecd52b-baeb-4621-a07d-e9c9bde9e120)
+
+Then pick up your input mq -> input message parsing and set the message model
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/557f6e8a-65d6-4b70-be37-7c7c448ecc75)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
