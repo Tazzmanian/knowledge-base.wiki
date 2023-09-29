@@ -115,6 +115,34 @@ service trace
 
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/56dcde77-152f-45a1-8a74-e786ea72d364)
 
+# SOAP Webservice
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/c5c5bffa-69ea-4982-b2f6-0732e2c53daf)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/f3b938bd-5cc9-43b0-a5cc-826e58f55df5)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/7742d376-09d5-4af5-9ece-7d5d8185b023)
+
+Importing WSDL in SOAP UI
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/f25b5f55-5947-4a59-a68f-8388903f4ffb)
+
+Here the WSDL has two methods/operations
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/2aca51a4-e0d7-4bb8-9ab8-3090f97e1569)
+
+
+## WSDL
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/0b218a8d-e7b6-4863-acd8-b60340972dac)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/efb71dd8-a54b-4dac-89a7-9ffb9e9e9298)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/11f7bcd9-a631-4f95-959a-936c087a4cef)
+
+
+
+
 
 
 
