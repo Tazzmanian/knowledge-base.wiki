@@ -6,6 +6,29 @@ Every integration node contains an integration server. The old name is execution
 
 Local Queue is a queue which physical stores some message.
 
+# MQ
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/7e708b0f-0a45-4d5f-9757-1ed951c436df)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/e8f8d8d4-0158-4fe3-b282-a1c0c43dccde)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/981a80cd-2c5f-4e4c-b7c4-a0632cc94b2a)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/080694e6-03fa-49c4-b772-5b6b0f7f606d)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/a7ee9904-b087-4b05-8ccb-b833f91b8168)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/1477e092-9349-435c-92e6-a8ec431768c5)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/e77435bc-8257-4758-bf20-5e39ddd6af54)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/1f5084ca-0efd-46c8-b8f7-1f74f2ed8051)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/8343dc97-d6f3-42b5-a57c-80b1508188a5)
+
+
+
+
 # MQ Input
 ## Parser Options
 ### Input Message Parsing
