@@ -26,6 +26,26 @@ Local Queue is a queue which physical stores some message.
 
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/8343dc97-d6f3-42b5-a57c-80b1508188a5)
 
+# Logical Tree
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/13f8e39d-5889-43f8-880c-92a714a200e7)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/d95b7f28-f8a4-46ae-a911-df6d7b15798c)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/56f86f69-7164-4aee-bd9e-b021c20fb008)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/2f286c5a-3f96-4e58-9458-9209482ebca4)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/817f5a38-726e-4b63-b32e-05715358ffe8)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/534f6d95-c04e-4aa3-ab64-77f404de4a2b)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/7f7df2c6-98ca-4b61-9cbd-40c5c26639eb)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/afbfaf30-131f-44b5-b459-cfed85e4820f)
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/10fdcf18-d430-462f-8e7f-cc00b682b766)
+
 
 
 
