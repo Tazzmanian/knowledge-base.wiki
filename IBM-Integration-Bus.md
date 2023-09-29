@@ -99,28 +99,21 @@ Then pick up your input mq -> input message parsing and set the message model
 
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/557f6e8a-65d6-4b70-be37-7c7c448ecc75)
 
+# Trace & User Trace & Service Trace
 
+Service trace provide more information than User trace.
 
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/f25a8638-3202-464e-b51e-7212f8383513)
 
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/cd1687d1-94b4-4384-a146-b7a9c9620528)
 
+user trace 
 
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/249b2221-f9e2-4925-a2f5-a0cd26559d24)
 
+service trace
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/56dcde77-152f-45a1-8a74-e786ea72d364)
 
 
 
