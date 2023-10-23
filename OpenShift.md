@@ -86,17 +86,71 @@ oc get pods
 ```
 ```
 oc rsh <pod_name> # attach to pod - open shell terminal to test your appliction before network configurations
+oc delete pod <pod_name> - delete pod
+oc get pods --watch
 ```
 
+# DeploymentConfig Basics
+```
+oc explain deploymentconfig
+```
+```
+    $ oc version
+     
+    # Version 3 will have a line like this
+    oc v3.11.0+0cbc58b
+     
+    # Version 4 will have a line like this
+    Client Version: 4.6.1
+```
+```
+    # Version 3 to 4.4
+    $ oc new-app quay.io/practicalopenshift/hello-world
+     
+    # Version 4.5+
+    $ oc new-app quay.io/practicalopenshift/hello-world --as-deployment-config 
+```
 
+```
+oc status
+```
+Delete deployment config
+```
+oc get svc
+oc get dc
+oc get istag
+oc delete <service_name> # oc delete svc/hello-world
+oc dekete <deployment_config> # oc delete dc/hello-world
+```
+Delete with label
+```
+oc describe dc/hello-world
+oc delete all -l app=hello-world
+```
+Naming deployments
+```
+oc new-app quay.io/practicalopenshift/hello-world --name myname --as-deployment-config 
+```
+Deploy from git repo
+```
+oc new-app <git_repo_path> --name myname --as-deployment-config 
+```
+ReplicationController
+```
+oc get -o yaml <dc/image_name> # get specs
+oc get rc # get replication controllers
+```
+Rollout and Rollback
+```
+oc get pods --watch or oc get pods -w
+oc rollout latest dc/hello-world
+```
+```
+oc rollback dc/hello-world
+```
 
-
-
-
-
-
-
-
-
-
-
+# Services and Routes
+```
+oc explain svc
+oc explain svc.spec
+```
