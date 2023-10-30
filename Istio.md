@@ -62,6 +62,7 @@ We need to set a label
 ```
 teo@TeodorT-P15v:~/course/warmup-exercise$ kubectl label namespace default istio-injection=enabled
 namespace/default labeled
+kubectl delete po --all # restart by deleting the pods
 ```
 This is needed for istio to gather information.
 
@@ -85,6 +86,31 @@ Changing in the yaml are redeployed via
 ```
 kubectl apply -f 4-application-full-stack.yaml
 ```
+
+# Telemetry
+- Kiali
+- Jaeger
+- Grafana
+
+## Kiali
+Follow the steps from warmup [ Hands on istio](https://github.com/Tazzmanian/knowledge-base/wiki/Istio/_edit#hands-on-istio) for 1-Telemetry.
+
+### Dynamic traffic routing
+```
+kubectl get virtualservices
+kubectl get vs
+kubectl get destinationrule
+kubectl get dr
+```
+
+## Jaeger
+Distributed tracing framework
+
+
+
+
+
+
 
 
 
