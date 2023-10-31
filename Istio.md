@@ -118,6 +118,21 @@ With Kiali it is by going to the services and from the action to pick `Create We
 
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/af1b4a2c-db1e-4bc3-9013-aeb66c32ea4d)
 
+```
+kubectl get virtualservices
+kubectl get vs
+kubectl get destinationrules
+kubectl get dr
+```
+```
+kubectl get vs <vs_name> -o yaml # can copy and use the yaml response
+```
+Doing that we can remove all rows with `~` as value and remove the Kiali metadata.
+
+The destination rules is similar.
+
+
+
 
 
 
