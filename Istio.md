@@ -106,6 +106,10 @@ kubectl get dr
 ## Jaeger
 Distributed tracing framework
 
+# Traffic Management
+- Canaries
+If you are planning to deploy a new version of the software component(image) but make that new image live for a percentage of the time.
+
 
 
 
