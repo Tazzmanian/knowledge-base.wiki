@@ -110,6 +110,16 @@ Distributed tracing framework
 - Canaries
 If you are planning to deploy a new version of the software component(image) but make that new image live for a percentage of the time.
 
+The easy way is to duplicate the Deployment and change the replicas for both deployments. It is important to have the `spec:template:metadata:label:app` the same so they are properly presented in Kiali. Also `metadata:name` can differ and we can add `spec:template:metadata:label:version` for additional naming in Kiali.
+
+The proper way is to create weighted routings. There are 2 way: yaml and Kiali (probably more).
+
+With Kiali it is by going to the services and from the action to pick `Create Weighted Routing`
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/af1b4a2c-db1e-4bc3-9013-aeb66c32ea4d)
+
+
+
 
 
 
