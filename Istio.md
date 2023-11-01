@@ -129,7 +129,15 @@ kubectl get vs <vs_name> -o yaml # can copy and use the yaml response
 ```
 Doing that we can remove all rows with `~` as value and remove the Kiali metadata.
 
-The destination rules is similar.
+The destination rules are similar.
+
+# Load Balancing
+## Session Affinity (Stickiness)
+Make a user use the container he first landed. - Consistent Hashing. Thought it doesn't work with weights.
+
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/87aff1d4-1089-4bc1-8e44-adb258a5b9bb)
+
+
 
 
 
