@@ -137,6 +137,9 @@ Make a user use the container he first landed. - Consistent Hashing. Thought it 
 
 ![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/87aff1d4-1089-4bc1-8e44-adb258a5b9bb)
 
+# Gateways
+
+
 
 
 
