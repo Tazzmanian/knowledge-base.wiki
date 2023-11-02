@@ -139,6 +139,50 @@ Make a user use the container he first landed. - Consistent Hashing. Thought it 
 
 # Gateways
 
+![image](https://github.com/Tazzmanian/knowledge-base/assets/16106932/98e8c3db-58f4-4d56-abe5-37b74d1dc3fe)
+
+```
+kubectl get po -n istio-system
+NAME                                    READY   STATUS    RESTARTS   AGE
+grafana-686cc64b9b-fnpbb                1/1     Running   0          18h
+istio-egressgateway-595dfb96b8-hwd9v    1/1     Running   0          18h
+**istio-ingressgateway-66cdbc7dc8-zzldm   1/1     Running   0          18h**
+istiod-685fc94db9-96ljx                 1/1     Running   0          18h
+jaeger-664d88ccf4-w7mx6                 1/1     Running   0          18h
+kiali-87c6d84b7-4tjcm                   1/1     Running   0          18h
+prometheus-84cf88dfb8-9gb5t             2/2     Running   0          18h
+```
+```
+kubectl get svc -n istio-system
+NAME                   TYPE           CLUSTER-IP       EXTERNAL-IP   PORT(S)                                                                      AGE
+grafana                NodePort       10.110.25.97     <none>        3000:31002/TCP                                                               18h
+istio-egressgateway    ClusterIP      10.101.159.243   <none>        80/TCP,443/TCP                                                               18h
+**istio-ingressgateway   LoadBalancer   10.106.31.130    <pending>     15021:32629/TCP,80:31380/TCP,443:31682/TCP,31400:31995/TCP,15443:31088/TCP   18h**
+istiod                 ClusterIP      10.102.63.247    <none>        15010/TCP,15012/TCP,443/TCP,15014/TCP                                        18h
+jaeger-collector       ClusterIP      10.96.51.41      <none>        14268/TCP,14250/TCP                                                          18h
+kiali                  NodePort       10.101.153.254   <none>        20001:31000/TCP,9090:31806/TCP                                               18h
+prometheus             ClusterIP      10.107.96.189    <none>        9090/TCP                                                                     18h
+tracing                NodePort       10.107.43.224    <none>        80:31001/TCP                                                                 18h
+zipkin                 ClusterIP      10.109.254.60    <none>        9411/TCP                                                                     18h
+```
+
+## Prefix based routing
+## Subdomain routing
+
+# Dart releases
+## Header based routing
+
+# Fault injection
+
+# Circuit Breaking
+Fail fast - when some service fails regularly or at high rate, the circuit breaker returns error instead of waiting for the error to happen, this reduces resource usage.
+
+# mTLS
+Istio-citadel is no longer separate pod.
+## Strict vs Permissive mTLS
+
+
+
 
 
 
